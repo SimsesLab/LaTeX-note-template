@@ -1,0 +1,56 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                                        %
+% - Skabelon lavet af Simon M. Nielsen - %
+%                                        %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage[utf8]{inputenc} % Indtastning af specialtegn, f.eks. æ, ø og å
+\usepackage[T1]{fontenc}    % Korrekt visning af specialtegn i PDF-dokumentet
+\usepackage{lipsum}         % Mulighed for at lave midlertidig filler tekst.
+\usepackage{graphicx}       % Til at inkludere billeder
+\usepackage{array}          % Giver flere muligheder for at tilpasse tabeller
+\usepackage{makecell}       % Til at lave line breaks i tabelceller
+\usepackage{geometry}       % For at justere sidemargener og layout
+\usepackage{amsmath}        % For at kunne skrive komplekse matematiske ligninger
+\usepackage{soul}           % For at bruge strikethrough på tekst
+\usepackage{amssymb}        % For at bruge checkmark
+\usepackage{float}          % For at kunne styre placering af billeder
+\usepackage{xcolor}         % For at kunne farve tekst
+\usepackage{siunitx}        % Til korrekt formatering af SI-enheder og tal
+
+% Dokument størrelse og margin
+\geometry{a4paper, margin=2.5cm} %, top=0cm
+
+% Skrifttype
+\usepackage{lmodern} % or helvet
+\renewcommand{\familydefault}{\sfdefault}
+
+% Pakke til at lave genveje(Hyper links) i dokumentet
+\usepackage{hyperref} 
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue!70!black,
+    citecolor=black,
+    filecolor=black,
+    urlcolor=black
+}
+
+% Pakke til at ændre \chapter 
+\usepackage{titlesec}
+\titleformat{\chapter}[hang]{\normalfont\huge\bfseries}{\thechapter\ }{10pt}{}
+\titlespacing*{\chapter}{0pt}{-30pt}{20pt}
+
+% Giv indholdsfortegnelsen et andet navn
+\renewcommand{\contentsname}{Indhold} 
+
+% For at kunne vise kode snippets i dokumentet med syntax highlighting.
+\usepackage{minted}
+\setminted{
+  fontfamily=ttfamily,
+  fontsize=\small,
+  frame=lines,
+  linenos=true,
+  tabsize=4,
+  obeytabs=true,
+  breaklines=true
+  }
